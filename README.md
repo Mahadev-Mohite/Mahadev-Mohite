@@ -15,6 +15,7 @@ modern frontend and backend technologies. Experienced in a building scalable and
 - HTML5
 - CSS3
 - JavaScript
+- TypeScript
 
 ### Backend
 - Node.js
@@ -22,9 +23,13 @@ modern frontend and backend technologies. Experienced in a building scalable and
 - Fast API
 - Express.js
 - REST APIs
+- Python
 
 ### Database
-- MongoDB / MySQL / PostgreSQL / Vector DB / Redis
+- MongoDB / MySQL / PostgreSQL / Vector DB / Redis / Sequalize  / Prisma / TypeORM 
+  
+# Other 
+- github , VS code , PG Admin , XAMPP. Pycharm , Prompts , ChatGPT , Claude, Cursor , WebScraping , Playwrite , Selenium
 
 
 ## 📊 What I Work On
