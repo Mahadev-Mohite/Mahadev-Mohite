@@ -2,8 +2,8 @@
 
 ### SDE II | Full Stack Developer | React.js | Node.js
 
-I build scalable web applications and integrations with
-modern frontend and backend technologies.
+I build scalable Full Stack web applications with
+modern frontend and backend technologies. Experienced in a building scalable and robust application from scratch , turning idea into Software that solve a real problem.
 
 ---
 
@@ -24,7 +24,7 @@ modern frontend and backend technologies.
 - REST APIs
 
 ### Database
-- MongoDB / MySQL / PostgreSQL / Vector DB
+- MongoDB / MySQL / PostgreSQL / Vector DB / Redis
 
 
 ## 📊 What I Work On
